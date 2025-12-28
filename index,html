@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO META TAGS -->
+    <title>Yerrabothu Sai Kumar Reddy | Application Security Engineer & VAPT Analyst</title>
+    <meta name="description" content="Application Security Engineer & VAPT Analyst specializing in OWASP Top 10, Web Application Penetration Testing, Bug Bounty, and Vulnerability Assessment. Open to global opportunities.">
+    <meta name="keywords" content="Application Security Engineer, VAPT Analyst, Web Penetration Testing, OWASP Top 10, Bug Bounty, Cyber Security Portfolio">
+    <meta name="author" content="Yerrabothu Sai Kumar Reddy">
+
+    <!-- GOOGLE SEO SCHEMA -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Yerrabothu Sai Kumar Reddy",
+      "jobTitle": "Application Security Engineer",
+      "url": "https://saikumar5468.github.io",
+      "sameAs": [
+        "https://www.linkedin.com/in/yerrabothu-sai-kumar-reddy-40b944231",
+        "https://github.com/saikumar5468"
+      ],
+      "knowsAbout": [
+        "Application Security",
+        "OWASP Top 10",
+        "VAPT",
+        "Web Penetration Testing",
+        "Bug Bounty"
+      ]
+    }
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: #0f172a;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+        header {
+            background: #020617;
+            padding: 45px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+        header p {
+            color: #38bdf8;
+            font-size: 18px;
+        }
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            color: #38bdf8;
+            border-bottom: 2px solid #1e293b;
+            padding-bottom: 10px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+        .card {
+            background: #020617;
+            padding: 25px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Yerrabothu Sai Kumar Reddy</h1>
+    <p><strong>Application Security Engineer | VAPT Analyst</strong></p>
+    <p><em>Breaking Applications to Build Secure Systems</em></p>
+    <p>
+        Hyderabad, India | Open to Global Opportunities 🌍<br>
+        📧 Vinaysaiprabha@gmail.com | 📞 +91 9182137347<br>
+        <a href="https://www.linkedin.com/in/yerrabothu-sai-kumar-reddy-40b944231" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/saikumar5468" target="_blank">GitHub</a> |
+        <a href="resume.pdf" target="_blank">Download Resume</a>
+    </p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>
+        I am a passionate <strong>Application Security and VAPT professional</strong> with a strong attacker mindset and hands-on
+        experience in identifying, exploiting, and documenting real-world security vulnerabilities.
+    </p>
+    <p>
+        I specialize in <strong>OWASP Top 10</strong> vulnerabilities and focus on understanding how applications break,
+        why they break, and how to fix them securely. I prefer deep manual testing over blind automation.
+    </p>
+    <p>
+        My goal is to work with security teams to <strong>reduce business risk</strong>, strengthen application security posture,
+        and help developers build secure-by-design systems.
+    </p>
+</section>
+
+<section>
+    <h2>Core Skills</h2>
+    <div class="card">
+        <ul>
+            <li>Web Application Penetration Testing (Black Box & Grey Box)</li>
+            <li>OWASP Top 10 – SQLi, XSS, IDOR, SSRF, CSRF, XXE</li>
+            <li>Authentication & Authorization Testing</li>
+            <li>Business Logic & Access Control Flaws</li>
+            <li>Vulnerability Validation, Risk Rating & Reporting</li>
+            <li>Secure Coding Awareness & Remediation Guidance</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Security Tools & Technologies</h2>
+    <div class="card">
+        <ul>
+            <li><strong>Burp Suite</strong> – Manual testing, request manipulation, exploit validation</li>
+            <li><strong>OWASP ZAP</strong> – Automated scanning & verification</li>
+            <li><strong>Nmap</strong> – Network & service enumeration</li>
+            <li><strong>SQLmap</strong> – SQL injection validation (ethical testing)</li>
+            <li><strong>Metasploit</strong> – Exploitation framework & labs</li>
+            <li><strong>Wireshark</strong> – Network traffic analysis</li>
+            <li><strong>Kali Linux</strong> – Primary penetration testing OS</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Projects & Practical Experience</h2>
+
+    <div class="card">
+        <h3>Web Application Penetration Testing – Vulnerable E-Commerce Application</h3>
+        <ul>
+            <li>Performed full-scope Web Application VAPT from reconnaissance to exploitation</li>
+            <li>Identified critical OWASP Top 10 vulnerabilities</li>
+            <li>Manually validated vulnerabilities to avoid false positives</li>
+            <li>Prepared detailed vulnerability reports with impact & remediation</li>
+            <li>Mapped findings to OWASP and CWE standards</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>CTF, Labs & Bug Bounty Practice</h3>
+        <ul>
+            <li>Solved real-world Capture The Flag (CTF) challenges</li>
+            <li>Hands-on labs on Hack The Box & TryHackMe</li>
+            <li>Practiced bug bounty methodologies (HackerOne & Bugcrowd style)</li>
+            <li>Developed understanding of attack chaining & exploitation logic</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Professional Exposure</h2>
+    <div class="card">
+        <ul>
+            <li>Hands-on experience through virtual internships and security labs</li>
+            <li>Worked on real-world security scenarios and misconfigurations</li>
+            <li>Experience documenting vulnerabilities professionally</li>
+            <li>Understanding of enterprise security assessment workflows</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <div class="card">
+        <p>
+            <strong>B.Tech – Computer Science (Cybersecurity)</strong><br>
+            Marri Laxman Reddy Institute of Technology & Management (2025)<br>
+            CGPA: 7.53
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Certifications & Training</h2>
+    <div class="card">
+        <ul>
+            <li>AICTE–EduSkills Virtual Internship – Palo Alto Cybersecurity</li>
+            <li>Practical Infosec – Associate Level VAPT Training</li>
+            <li>Cyber Security & Digital Forensics Workshop (JNTUH)</li>
+            <li>Mastercard Cybersecurity Job Simulation – Forage</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Looking for Opportunities</h2>
+    <div class="card">
+        <p>
+            Actively seeking roles in <strong>Application Security, VAPT, SOC Analyst, or Junior Pentesting</strong>.
+            Open to internships, full-time positions, and global remote opportunities.
+        </p>
+        <p>
+            If you are looking for a motivated security professional with a strong foundation and hands-on mindset,
+            I would love to contribute to your security team.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Yerrabothu Sai Kumar Reddy | Cyber Security Portfolio
+</footer>
+
+</body>
+</html>
